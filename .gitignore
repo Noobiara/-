@@ -1,0 +1,23 @@
+# Сборка и виртуальные окружения
+build/
+dist/
+*.spec
+build_env/
+venv/
+__pycache__/
+*.pyc
+*.whl
+
+# Внешние бинарники и локальные настройки
+ffmpeg.exe
+Tesseract-OCR/
+auto_trim_config.json
+
+# Временные папки и видео
+trimmed_parts/
+Готовые видео файлы/
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.tmp
